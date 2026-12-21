@@ -1,0 +1,299 @@
+body,
+html {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    scrollbar-color: #30b4c9 #179aaf;
+    scrollbar-width: auto;
+    
+    background-color: #3c486a;
+}
+
+@font-face{
+    font-family: myPixelFont; /* set name */
+    src: url(res/BigBlueTerm437NerdFont-Regular.ttf); /* custom font in the current directory */
+
+}
+
+a {
+    font-weight: bold;
+    color: #3c486a;
+    text-decoration:none;
+}
+
+a:hover, a:focus {
+    color: #eef0f6;
+}
+
+::selection{
+    color: #3c486a;
+    background-color: #eef0f6;
+
+}
+
+* {
+    box-sizing: border-box;
+}
+
+button, #submitButton{
+    border-style: outset;
+    border-width: 5px;
+    border-color: #179aaf;
+    background-color: #30b4c9;
+}
+
+form {
+  border: 3px solid #f1f1f1;
+}
+
+h1 {
+    margin: 0;
+    font-size: 40pt;
+    text-align: center;
+    font-weight: normal;
+    font-family: myPixelFont;
+    color: #eef0f6;
+}
+
+h2, h3, h4{
+    
+    font-family: myPixelFont;
+    color: #eef0f6;
+}
+
+
+h8{
+    padding-left: 10%;
+    font-family: myPixelFont;
+    color: #eef0f6;
+}
+
+img{
+    width: 75%;
+    height: auto;
+    padding-left: 15%;
+}
+
+label{
+    font-family: myPixelFont;
+}
+
+p{
+  font-family: "Times New Roman", Times, serif;
+    color: #eef0f6;
+}
+
+span{
+    color:white; 
+    background:black;
+    padding:5px;
+}
+
+u {
+    text-decoration: dashed underline 1px; /*this makes underlines a dashed line instead of a solid one. delete this bit if you want them to be normal.*/
+}
+
+ul {
+    list-style: "➢ "; /*this is the custom bullet point for lists. change or delete it if you prefer!*/
+}
+
+video{
+    padding-left: 15%;
+    width: 75%;
+    height: 75%;
+}
+
+
+#button_container{
+    display: flex;
+    margin-bottom: -25px;
+}
+
+#footerContent{
+    display: inline-flex;
+    padding-left: 35%;
+    font-family: myPixelFont;
+    justify-content: space-between;
+    column-gap: 1em;
+}
+
+#footerLink{
+    font-family: "Times New Roman", Times, serif;
+    color: black;
+    text-decoration: none;
+}
+
+#form_container{
+  /* padding: 25px 200px 15px 200px; */
+  padding: 10% 15% 1% 15%;
+  margin-top: 2%;
+  height: 100%;
+  background-color: #3c486a;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+#goBackToIndex{
+    
+    text-align: center;
+}
+
+#goBackToIndex a{
+    color: black;
+    text-decoration: none;
+    font-family: myPixelFont;
+}
+
+#header {
+    background-color: #3c486a;
+    color: #eef0f6;
+    border-bottom: ridge 4px;
+    height: 80px;
+    margin-left: 220px;
+    font-size: 40pt;
+
+    font-family: myPixelFont;
+}
+
+#index, #two, #three, #four, #five, #six {
+    background-color: #2a344c; /* 3c486a   ||   2a344c*/
+    color: #eef0f6;
+    top: 0;
+}
+
+#legalNotice{
+    padding: 0 2% 0 2%;
+}
+
+#logo {
+    border-bottom: 4px ridge;
+    height: 150px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    padding-right: 1%;
+}
+
+#logo img {
+    width: 100px;
+    height: auto;
+}
+
+#login_image{
+  width: 20%;
+  height: auto;
+}
+
+#login_link{
+    text-decoration: none;
+    color: black;
+}
+
+.bigImg{
+    
+    width: 50%;
+    height: auto;
+}
+
+.button_links{
+    
+    padding: 5px 0 15px 0;
+}
+
+.container {
+  padding: 16px;
+}
+
+.fiche_profil_container{
+    display:inline-flex;
+    justify-content: center;
+    margin: -4% 0% 0% 0%;
+    padding-top: 5%
+    /* background-color: #DC143C99; */
+}
+
+/* used for the user icon in the login page */
+.imgcontainer {
+  text-align: center;
+  margin: 24px 0 12px 0;
+}
+
+.mail_form_container{
+  padding: 5% 15% 1% 15%;
+  text-align: center;
+}
+
+.main {
+    overflow: hidden;
+    height: calc(120vh - 30px);
+    margin-left: 220px;
+}
+
+.page {
+    padding: 20px;
+    height: 100%;
+    overflow: auto;
+    margin-bottom: 2000px;
+}
+
+
+.page a{
+    font-weight: bold;
+    color: #eef0f6;
+}
+
+.profilClientH2{
+    text-align: center;
+}
+
+.profile_getters{
+    margin: 0 10% 0 0%;
+}
+
+.profileImage{
+  width: 50%;
+  height: auto;
+}
+
+.sidebar {
+    /* background-image: url(https://i.postimg.cc/BQJZ6CjP/Ricppr.gif); */
+    background-color: #3c486a;
+}
+
+
+.sidebar {
+    height: 100%;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 220px;
+    border-right: ridge 4px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.sidebarinner {
+    overflow: auto;
+    scrollbar-width: thin;
+    height: calc(100% - 150px);
+}
+
+.sidebar ul {
+    padding: 0;
+    list-style-position: inside;
+    font-size: 14pt;
+}
+
+.sidebar li {
+    font-family: myPixelFont;
+    border-style: outset;
+    border-width: 10px;
+    padding: 5px;
+    width: 85%;
+    margin: auto;
+
+    
+    border-color: #179aaf;
+    background-color: #30b4c9;
+}

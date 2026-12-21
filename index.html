@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Homelab 2026</title>
+    <link rel="icon" type="image/x-icon" href="/img/desktopIcon.png"> 
+
+    <link href="style.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Frijole&display=swap" rel="stylesheet">
+
+
+    <!--this is the only javascript used, it's for the gif toggle-->
+    <script src="https://file.garden/Zj2Uk_oh-G9Y8Bit/freezeframe.js"></script>
+
+  </head>
+  <body> 
+
+    <!--this is the strip at the top of the page-->
+    <div id="header">
+      <h1>My Homelab</h1>
+    </div>
+
+    <!--this is the sidebar!-->
+    <div class="sidebar">
+
+      <!--this is the top left box, for a logo or something-->
+      <div id="logo">
+        <img src="img/desktop_terminal.gif" class="animated">
+      </div>
+      <!--end of top left box-->
+
+      <!--this is the content of the rest of the sidebar. you can put whatever you want!-->
+      <div class="sidebarinner">
+
+        <h4>gif animation toggle: </h4>
+        <p><button class="start">⏵</button>
+        <button class="stop">⏸</button>
+        </p>
+
+        <h2>Navigation</h2>
+
+        <ul>
+          <li><a href="#index">Home</a></li>
+          <li><a href="#two">NAS</a></li>
+          <li><a href="#three">SMTP server</a></li>
+          <li><a href="#four">Multi-apps server</a></li>
+          <li><a href="#five">Web server</a></li>
+          <!--
+            <li><a href="#six">Topology</a></li>
+            -->
+        </ul>
+
+        <br>
+        <!--
+          <h2><a id="login_link"href="#">Log in</a></h2>
+        -->
+        
+        <h2>My links</h2>
+      <div id="button_container">
+          <div class="button_links">
+            <button><a href="https://replit.com/@Folbird/" target="_blank">Replit</a></button>
+            
+            <button><a href="https://fr.linkedin.com/in/jody-marcialis-b49851385" target="_blank">Linked-in</a></button>
+          </div>
+          <div class="button_links">
+            <button><a href="https://github.com/jodymarcialis" target="_blank">Github</a></button>
+            <button><a href="https://framagit.org/Jody" target="_blank">Framagit</a></button>
+          </div>
+      </div>
+      </div>
+    </div>
+  <!--that's the end of the sidebar!-->
+
+  <!--this is the container box-->
+  <div class="main">
+
+    <!--and here's the first page-->
+    <div id="index" class="page">
+      <h2>Welcome</h2>
+      <p>Here is a website that documents a small homelab I mage in 2026! I reused a few old laptops I either 
+        bought or already had, and I felt like doing a website to present my projects, so enjoy!</p>
+
+      <p>Here is the structure of each page (except the main section):</p>
+
+      <ul>
+        <li>Global information concerning each server</li>
+        <li>The software and applications used</li>
+        <li>The "Gallery", a section that contains a few screenshots and sometimes video recordings of the setup, alongside a pic of the computer</li>
+      </ul>
+
+      <h2>Why this site ?</h2>
+      <p>This site has been made to document the making and evolution of my homelab. I really like tinkering with old computers and laptops, and I have a few spare in my house, so I used them to build a homelab and practice using Linux for another purpose than just my studies, but for a hobby too.</p>
+        
+      <h2>Why this aesthetic ?</h2>
+      <p>With the rise of AI generating code and websites, and a personnal attraction to ARGs containing (retro) websites, the goal aimed here is to recreate an old website that looks like it was made during the 90s or early 2000s, by humans. Thus I did not used any frameworks or any php (yet). The template was taken from <a href="https://xixxii.neocities.org/gooftown/foryou/premades/spicelayout" target="_blank">neoticities</a></p>
+      
+
+    </div>
+    <!--end of first page-->
+
+    <!--second page-->
+    <div id="two" class="page">
+      <h2>NAS</h2>
+      <h3>Info and software</h3>
+      <p>A NAS (Network Attached Storage) is a device used to store data, which can be accessed through the network.</p>
+
+      <p>To make my NAS, I first tried an SMB share with Linux, but since it didn't work very well (I set the permission to access the share, but not to transfer files), I used <a href="https://www.truenas.com/" target="_blank">TrueNAS</a> instead. It is based on Debian, which offered me a much better UI than the classical Linux desktop environement for managing disks.</p>
+
+      <h3>Gallery</h3>
+
+      <div>
+        <div>
+          <h8>TrueNAS' dashboard</h8>
+          <br>
+          <img src="img/truenas_snippet.PNG" alt="truenas dashboard"/>
+        </div>
+        <br><br><br>
+        <div>
+          <h8>The desktop used, an Acer AX3400</h8>
+          <br>
+          <img class="bigImg" src="img/ax3400.jpg" alt="desktop for truenas"/>
+        </div>
+      </div>        
+    </div>
+    <!--end of second page-->
+
+    <!--third page-->
+    <div id="three" class="page">
+      <h2>SMTP server</h2>
+      <h3>Info and software</h3>
+      <p>An SMTP server (Simple Mail Transfer Protocol) is a server used to send e-mails. From what I've heard, I thought it would not be easy, but it was actually pretty manageable to setup. For this, I used Debian linux, and installed the <a href="https://www.postfix.org/" target="_blank">postfix</a>, <a href="https://dovecot.org/" target="_blank"></a>dovecot</a> packages for the server side, and <a href="https://www.thunderbird.net/en-US/" target="_blank">thunderbird</a> for the client side. I used a temporary custom domain name for the e-mail addresses, created two account on my laptop and used them to create two thunderbird accounts. Then, to verify that the server worked, I wrote an e-mail that I sent, and recieved it !</p>
+
+      <h3>Gallery</h3>
+      <div>
+        <div>
+          <h8>Video 1: Server side setup</h8>
+          <video controls>
+            <source src="video/SMTP_software_install.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+          </video>
+          <br><br><br>
+        </div>
+        <br><br><br>
+        <div>
+          <h8>Video 2: Client side setup</h8>
+          <video controls>
+            <source src="video/SMTP_thunderbird_usage.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+          </video>
+          <br><br><br>
+        </div>
+        <div>
+          <h8>Fig. 1: Thunderbird screenshot</h8>
+          <img src="img/thunderbird_test_mail.png" alt="desktop for truenas"/>
+          <br><br><br>
+        </div>
+        <div>
+          <h8>Fig. 2: The laptop used for this server</h8>
+          <br>
+          <img class="bigImg" src="img/smtp_hardware.jpg" alt="desktop for truenas"/>
+          <br><br><br>
+        </div>
+        
+        <br><br><br>
+      </div>
+    </div>
+    <!--end of third page-->
+
+    <!--fourth page-->
+    <div id="four" class="page">
+      <h2>Multi applications server</h2>
+      <p>This server is a multi applications server. I used another SSD on which I installed Debian, and installed <a href="https://casaos.zimaspace.com/" target="_blank">casaOS</a>. On it, I installed many applications, such as <a href="https://jellyfin.org/" target="_blank">Jellyfin</a> for a small home media player (the disk wasn't very big, only 120Gb), <a href="https://github.com/C4illin/ConvertX" target="_blank">convertX</a>  for local file conversions without going on the web, and a <a href="https://nextcloud.com/" target="_blank">NextCloud</a> instance.</p>
+    
+      <h3>Gallery</h3>
+      <div>
+        <div>
+          <h8>Fig. 1: Screenshot of the CasaOs UI</h8>
+          <br>
+          <img src="img/casaos_dashboard.png" alt="casaos ui"/>
+          <br><br><br>
+        </div>
+        <br><br><br>
+        <div>
+          <h8>Fig. 2: laptop used to show the casaOS UI</h8>
+          <br>
+          <img class="bigImg" src="img/casaos_hardware.jpg" alt="casaos ui"/>
+          <br><br><br>
+        </div>
+      </div>
+      <br>
+    </div>
+    <!--end of fourth page-->
+
+    <!--sixth page-->
+    <div id="five" class="page">
+        <h2>Web server</h2>
+          <p>The first branch of computer science I ever was interested in was web developpement, 
+            and after making multiple websites through the years, now I put up a web server on my local network. 
+            I tried first with nginx by watching a tutorial on youtube, but I had some issues,
+             so I sticked to <a href="https://httpd.apache.org/" target="_blank">Apache</a>, and the installation and configuration was much quicker 
+             and easier. For the static part, I thought that the address of the server was localhost (1270.0.01), 
+             but I understood at the end of the video that the address was different (127.0.1.1). I didn't set up Apache for php yet, and didn't get an SSL certificate since it is a static site for testing purposes only, but I will in the future.</p>
+            
+          <h3>Gallery</h3>
+
+          <div>
+            <h8>Screenshot of the server's landing page</h8>
+            <br>
+            <img src="img/webServer_snippet-Capture d’écran 2026-12-21 140638.PNG" alt="truenas dashboard"/>
+          </div>
+          <br>
+
+          <h8>Video 1: Installation and setup of apache</h8>
+          <video controls>
+              <source src="video/apache_config_localhost.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+          </video>
+          <br>
+          
+          <h8>Video 2: Setting up the firewall of the server to make it available on the local network</h8>
+          <video controls>
+            <source src="video/webServer_through_ip_address_test.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+          </video>
+          <br>
+          
+          <h8>Video 3: Accessing the website from another device</h8>
+          <video controls>
+                <source src="video/webServer_through_local_network.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+              </video>
+          <br>      
+    </div>
+    
+    
+    <!--end of sixth page-->
+
+    <!--seventh page-->
+    <!--
+    <div id="six" class="page">
+      <h2>Topology of the network</h2>
+      <p>For the topology, it was pretty fast since I already used Packet Tracer in the past. Though, there are some differences between the topology and the reality: the SMTP, multi-apps and web server were made on the same machine, but on different boot drives. Thus, I separated them into two different servers. Plus, I don't have a switch, since most of my servers were made on one machine, and used one after the other, not at the same time.</p>
+      <p>I also wanted to add a graph since this data structure is important for networks. We can see the network sort of as an extended star: each server and user's PC nodes are at the end branches, while the home router and switch are the "main" nodes. And since it is a home network, it doesn't need any more switches, trunking, or QoS/redundancy by meshing of any sort, it stays pretty simple.</p>
+      <h3>Gallery</h3>
+      <img src="img/topology_homelab_2026.png" alt="physical topology"/>
+      <br>
+      <h8>Fig. 1: Physical topology made with Packet Tracer</h8>
+      
+      <br>
+      <br>
+      <br>
+
+      <img src="img/graph_topo_homelab_0226.png" alt="graph topology"/>
+      <br>
+      <h8>Fig. 2: An undirected graph that represents the network</h8>
+      <br>
+    </div>
+
+  </div>
+    -->
+      
+  <footer>
+    <div id="footerContent">
+      <p>© Jody Marcialis, 2026 </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  </body>
+</html>
