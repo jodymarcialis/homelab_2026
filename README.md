@@ -37,3 +37,10 @@ homelab_2026/
     └── webServer_through_local_network.mp4
 
 ```
+
+# captures d"écran du projet
+
+<img width="1919" height="932" alt="index_demo" src="https://github.com/user-attachments/assets/b046f205-6eed-4520-b6ac-e9d7dea4c523" />
+
+<img width="1920" height="926" alt="webserver_demo" src="https://github.com/user-attachments/assets/4c8e4ef9-68a2-48eb-82d6-205378b7416e" />
+
